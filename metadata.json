@@ -1,0 +1,6 @@
+{
+  "name": "Իսպաներենի Ժամանակներ - Spanish Grammar",
+  "description": "Իսպաներենի բայական ժամանակների ամբողջական տեսական և գործնական ձեռնարկ հայերեն թարգմանությամբ, ինտերակտիվ խաղերով և որոնման համակարգով։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
